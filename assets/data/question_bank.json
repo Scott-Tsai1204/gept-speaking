@@ -3630,6 +3630,566 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_easy_140",
+      "text": "I am twenty-one years old.",
+      "difficulty": "easy",
+      "topic": "personal_information",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 48",
+      "notes": "CD 1-34",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "personal_information",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_098",
+      "text": "They drove all night before reaching the coast.",
+      "difficulty": "medium",
+      "topic": "travel",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 48",
+      "notes": "CD 1-34",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "travel",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_099",
+      "text": "Acid rain can kill trees and damage buildings.",
+      "difficulty": "medium",
+      "topic": "environment",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 48",
+      "notes": "CD 1-34",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "environment",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_141",
+      "text": "Was that the last train?",
+      "difficulty": "easy",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 48",
+      "notes": "CD 1-34",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_051",
+      "text": "Don't forget to put a period at the end of sentences.",
+      "difficulty": "hard",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 48",
+      "notes": "CD 1-34",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_052",
+      "text": "I'll go to the baseball game even if it rains.",
+      "difficulty": "hard",
+      "topic": "sports",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 49",
+      "notes": "CD 1-35",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "sports",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_142",
+      "text": "They had the time of their lives.",
+      "difficulty": "easy",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 49",
+      "notes": "CD 1-35",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_143",
+      "text": "Could you ask me again tomorrow morning?",
+      "difficulty": "easy",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 49",
+      "notes": "CD 1-35",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_100",
+      "text": "Do we really need to buy a new car?",
+      "difficulty": "medium",
+      "topic": "shopping",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 49",
+      "notes": "CD 1-35",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "shopping",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_101",
+      "text": "The watch is made of gold and leather.",
+      "difficulty": "medium",
+      "topic": "clothing",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 49",
+      "notes": "CD 1-35",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "clothing",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_144",
+      "text": "Fred and Randy always go golfing together.",
+      "difficulty": "easy",
+      "topic": "sports",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 50",
+      "notes": "CD 1-36",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "sports",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_053",
+      "text": "There aren't many people on the streets at this hour.",
+      "difficulty": "hard",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 50",
+      "notes": "CD 1-36",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_102",
+      "text": "When do we have to register for the class?",
+      "difficulty": "medium",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 50",
+      "notes": "CD 1-36",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_145",
+      "text": "Move the table next to the window.",
+      "difficulty": "easy",
+      "topic": "home",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 50",
+      "notes": "CD 1-36",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "home",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_146",
+      "text": "Do you feel sorry for zoo animals?",
+      "difficulty": "easy",
+      "topic": "animals",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 50",
+      "notes": "CD 1-36",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "animals",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_103",
+      "text": "I take cream and sugar in my coffee.",
+      "difficulty": "medium",
+      "topic": "food",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 51",
+      "notes": "CD 1-37",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "food",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_054",
+      "text": "As she left the post office, a bicycle came out of nowhere and hit her.",
+      "difficulty": "hard",
+      "topic": "stories",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 51",
+      "notes": "CD 1-37",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "stories",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_104",
+      "text": "Is it a good time to ask him for money?",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 51",
+      "notes": "CD 1-37",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_105",
+      "text": "Jason will go to the meeting only if you go.",
+      "difficulty": "medium",
+      "topic": "school_work",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 51",
+      "notes": "CD 1-37",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school_work",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_106",
+      "text": "Does Sabrina want to study in Australia this summer?",
+      "difficulty": "medium",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 51",
+      "notes": "CD 1-37",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_147",
+      "text": "My brother studies engineering in university.",
+      "difficulty": "easy",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 52",
+      "notes": "CD 1-38",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_148",
+      "text": "Listen to me.",
+      "difficulty": "easy",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 52",
+      "notes": "CD 1-38",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_107",
+      "text": "She played the flute at the Christmas concert.",
+      "difficulty": "medium",
+      "topic": "music",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 52",
+      "notes": "CD 1-38",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "music",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_108",
+      "text": "Who is the president of the company?",
+      "difficulty": "medium",
+      "topic": "school_work",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 52",
+      "notes": "CD 1-38",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school_work",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_149",
+      "text": "Does the postman ever come on Saturdays?",
+      "difficulty": "easy",
+      "topic": "services",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 52",
+      "notes": "CD 1-38",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "services",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_150",
+      "text": "Is there anybody home?",
+      "difficulty": "easy",
+      "topic": "home",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 53",
+      "notes": "CD 1-39",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "home",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_055",
+      "text": "On the weekends, he usually goes for a drive in the countryside.",
+      "difficulty": "hard",
+      "topic": "weekend",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 53",
+      "notes": "CD 1-39",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "weekend",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_151",
+      "text": "What did you study in university?",
+      "difficulty": "easy",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 53",
+      "notes": "CD 1-39",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_056",
+      "text": "He wore a white shirt, green pants, and a long raincoat.",
+      "difficulty": "hard",
+      "topic": "clothing",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 53",
+      "notes": "CD 1-39",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "clothing",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_152",
+      "text": "Buy two and get one free.",
+      "difficulty": "easy",
+      "topic": "shopping",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 53",
+      "notes": "CD 1-39",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "shopping",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_057",
+      "text": "There's an old sweater at the back of my closet.",
+      "difficulty": "hard",
+      "topic": "clothing",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 54",
+      "notes": "CD 1-40",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "clothing",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_153",
+      "text": "Don't move.",
+      "difficulty": "easy",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 54",
+      "notes": "CD 1-40",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_154",
+      "text": "What is the biggest animal on earth?",
+      "difficulty": "easy",
+      "topic": "animals",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 54",
+      "notes": "CD 1-40",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "animals",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_058",
+      "text": "As soon as the sun goes down, the temperature drops quickly.",
+      "difficulty": "hard",
+      "topic": "weather",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 54",
+      "notes": "CD 1-40",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "weather",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_109",
+      "text": "Are you interested in buying some life insurance?",
+      "difficulty": "medium",
+      "topic": "services",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 54",
+      "notes": "CD 1-40",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "services",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -4257,6 +4817,97 @@
       "sourcePage": "Page 43",
       "notes": "CD 1-32",
       "suggestedTopic": "holidays",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_055",
+      "text": "The prince wanted to know who had left behind the glass slipper. He invited girls from all over the country to come to the palace and try it on. Every girl said the slipper was hers, but none could fit into it. The prince was very sad.",
+      "topic": "stories",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 48",
+      "notes": "CD 1-34",
+      "suggestedTopic": "stories",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_056",
+      "text": "The traffic in our city is terrible. Not only do we spend a long time stuck in traffic jams, but the scooters and cars cause a lot of air pollution. That can lead to many health problems. I think our government should spend more money to improve public transportation.",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 49",
+      "notes": "CD 1-35",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_057",
+      "text": "Betty likes to skip classes. One day, she snuck out of school and went to the Internet Café. As she was getting off the bus, she ran into her father. Her father was not pleased and scolded her for a long time. Betty promised never to skip school again.",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 50",
+      "notes": "CD 1-36",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_058",
+      "text": "The Internet is an excellent place to find information. The easiest way is to use a search engine. Just type in a topic that you're interested in and the search engine will display a list of web sites that have that information. Have you used a search engine before?",
+      "topic": "technology",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 51",
+      "notes": "CD 1-37",
+      "suggestedTopic": "technology",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_059",
+      "text": "Tom went to Thailand for a two-week holiday. He took many photos of temples and beaches. But when he got the photos back, he was quite disappointed. There was a big yellow spot in the corner of each photo. \"What's this?\" he asked the clerk. The clerk replied, \"I believe that's your thumb, sir.\"",
+      "topic": "travel",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 52",
+      "notes": "CD 1-38",
+      "suggestedTopic": "travel",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_060",
+      "text": "Rick goes jogging every morning. He eats lots of fresh fruits and vegetables, and never eats junk food. Furthermore, he doesn't smoke or drink alcohol. No wonder he's never sick.",
+      "topic": "health",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 53",
+      "notes": "CD 1-39",
+      "suggestedTopic": "health",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_061",
+      "text": "A long time ago, people used seashells as money. Over the years people tried using a number of other items as money: tobacco, tea, fur, and even fishhooks. Eventually, gold and silver coins became the most popular form of money.",
+      "topic": "society",
+      "origin": "external",
+      "sourceBook": "GEPT04",
+      "sourcePage": "Page 54",
+      "notes": "CD 1-40",
+      "suggestedTopic": "society",
       "acceptedSuggestions": [
         "topic"
       ]
