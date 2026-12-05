@@ -4911,6 +4911,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_hard_065",
+      "text": "Should you have questions, feel free to call us at 0800-580-580.",
+      "difficulty": "hard",
+      "topic": "services",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "services",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_172",
+      "text": "I'd rather not talk about it now.",
+      "difficulty": "easy",
+      "topic": "feelings",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "feelings",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_135",
+      "text": "She just broke the world record for running.",
+      "difficulty": "medium",
+      "topic": "sports",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "sports",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_066",
+      "text": "I wish I could go to your party, but I can't.",
+      "difficulty": "hard",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_173",
+      "text": "How may I help you?",
+      "difficulty": "easy",
+      "topic": "services",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "services",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5750,6 +5825,18 @@
       "sourcePage": "Page 162",
       "notes": "book reads \"better ethan everyone\", corrected to \"than\" (user confirmed)",
       "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_072",
+      "text": "One day, a dog was going home with a piece of meat in his mouth. On his way, he had to cross a bridge over a small river. When he walked on the bridge, he happened to look down into the water and saw an image, which was like another dog in the water. He thought the dog in the water had an even bigger piece of meat than his own! He was angry, and he wanted the other dog's meat. So he opened his mouth and barked at that dog. But as he did, the piece of meat in his mouth dropped into the river.",
+      "topic": "stories",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedTopic": "stories",
       "acceptedSuggestions": [
         "topic"
       ]
