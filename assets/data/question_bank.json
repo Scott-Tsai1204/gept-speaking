@@ -4911,6 +4911,456 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_hard_065",
+      "text": "Should you have questions, feel free to call us at 0800-580-580.",
+      "difficulty": "hard",
+      "topic": "services",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "services",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_172",
+      "text": "I'd rather not talk about it now.",
+      "difficulty": "easy",
+      "topic": "feelings",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "feelings",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_135",
+      "text": "She just broke the world record for running.",
+      "difficulty": "medium",
+      "topic": "sports",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "sports",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_066",
+      "text": "I wish I could go to your party, but I can't.",
+      "difficulty": "hard",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_173",
+      "text": "How may I help you?",
+      "difficulty": "easy",
+      "topic": "services",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "services",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_067",
+      "text": "How old are you, if you don't mind my asking?",
+      "difficulty": "hard",
+      "topic": "personal_information",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "personal_information",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_174",
+      "text": "Take the medicine on an empty stomach.",
+      "difficulty": "easy",
+      "topic": "health",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "health",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_136",
+      "text": "Oh, excuse me. I didn't know anyone was here.",
+      "difficulty": "medium",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_068",
+      "text": "You'd better hurry up, or you're gonna be late again.",
+      "difficulty": "hard",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_137",
+      "text": "Would you please stop using your mobile phone?",
+      "difficulty": "medium",
+      "topic": "technology",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "technology",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_175",
+      "text": "Do you know what the sign says?",
+      "difficulty": "easy",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_069",
+      "text": "I'm not ready yet, so could you give me a few more minutes?",
+      "difficulty": "hard",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_138",
+      "text": "Hold on a second; I'll put you through.",
+      "difficulty": "medium",
+      "topic": "services",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "services",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_139",
+      "text": "Helen stopped talking after her teacher came in.",
+      "difficulty": "medium",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_140",
+      "text": "We have to check in two hours before the flight.",
+      "difficulty": "medium",
+      "topic": "travel",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "travel",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_141",
+      "text": "You can't take a chance on that.",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_142",
+      "text": "I hate fish. I just can't stand the taste.",
+      "difficulty": "medium",
+      "topic": "food",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "food",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_143",
+      "text": "I have a headache, and it's killing me!",
+      "difficulty": "medium",
+      "topic": "health",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "health",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_144",
+      "text": "Studying hard is all I ask of you.",
+      "difficulty": "medium",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_145",
+      "text": "Sooner or later, you have to make up your mind.",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_176",
+      "text": "The clown made me laugh out loud.",
+      "difficulty": "easy",
+      "topic": "entertainment",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "entertainment",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_146",
+      "text": "The old man wanted more than he really needed.",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_147",
+      "text": "He stopped his car first and then restarted the engine.",
+      "difficulty": "medium",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_148",
+      "text": "Is the customer asking for a cup of tea or coffee?",
+      "difficulty": "medium",
+      "topic": "restaurant",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "restaurant",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_149",
+      "text": "It is said that he is a handsome young man.",
+      "difficulty": "medium",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_150",
+      "text": "What sort of job are you looking for?",
+      "difficulty": "medium",
+      "topic": "school_work",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school_work",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_177",
+      "text": "Aren't you taking your vacation next week?",
+      "difficulty": "easy",
+      "topic": "travel",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "travel",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_178",
+      "text": "Which college did Tom go to?",
+      "difficulty": "easy",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_151",
+      "text": "It must be great and worth giving it a go.",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_179",
+      "text": "Could you wait a second, please?",
+      "difficulty": "easy",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5750,6 +6200,78 @@
       "sourcePage": "Page 162",
       "notes": "book reads \"better ethan everyone\", corrected to \"than\" (user confirmed)",
       "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_072",
+      "text": "One day, a dog was going home with a piece of meat in his mouth. On his way, he had to cross a bridge over a small river. When he walked on the bridge, he happened to look down into the water and saw an image, which was like another dog in the water. He thought the dog in the water had an even bigger piece of meat than his own! He was angry, and he wanted the other dog's meat. So he opened his mouth and barked at that dog. But as he did, the piece of meat in his mouth dropped into the river.",
+      "topic": "stories",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 15",
+      "suggestedTopic": "stories",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_073",
+      "text": "Jamie Oliver was born on May 27, 1975. He is a wonderful cook in the UK. He loves to share his secrets of cooking with people on his television shows. He believes that everyone can make simple but delicious food at home. But a lot of people in the UK have been so used to eating junk food. This is what Oliver wants to change. So he started by helping schools to serve fresh and healthy meats, vegetables, and fruits. He tried hard but failed, because feeding children healthily in Britain was still seen as a middle-class thing. It's really difficult to change people's eating habits!",
+      "topic": "food",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedTopic": "food",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_074",
+      "text": "My name is Alan, and I'm eighteen years old. I come from America. I just arrived in Taipei three weeks ago, and I plan to stay here for six months to learn some Chinese. So far, everything is great. I like this city and the school I go to very much. I have four classes every morning from Monday to Thursday, so I can travel a little bit around the city in the afternoon. On the weekend, my homestay parents, Mr. and Mrs. Lin, usually take me to lots of interesting places outside Taipei and show me so many great things about Taiwan. I'm so happy to be here that I don't want to go back to my own country!",
+      "topic": "self_introduction",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedTopic": "self_introduction",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_075",
+      "text": "Angry Birds is a video game created by a computer game company in Finland in 2009. Since then, over 12 million copies of the game have been sold worldwide. Players all over the world are crazy about those flying birds and round green pigs, which are the main figures of the game. You may wonder why it has become so successful. It is because this game is so funny and enjoyable that you do not want to stop once you start playing it. Besides, you can easily download this game to your computers or smartphones at a very low price. Because of its popularity, this video game was already made into a 3-D movie in 2016.",
+      "topic": "entertainment",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedTopic": "entertainment",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_076",
+      "text": "There is an English saying that an apple a day keeps the doctor away. It means eating apples may help keep you healthy. However, this is not to say you don't need to see a doctor when you don't feel well. In fact, you need more than apples to enjoy good health, and there are several things you can do every day other than eating foods that are good for you. For instance, never forget to wash your hands after using the bathroom and before every meal. Taking regular baths or showers is necessary, too. Also, try to get regular exercise and have a good night's sleep. All of these are simple but important things to help you stay healthy and strong.",
+      "topic": "health",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedTopic": "health",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_077",
+      "text": "Dear Diary, I saw him walking toward me this morning. He looked into my eyes, and I didn't know what to do, so I just looked the other way. I used to smile at him or say \"Hello\" to him. But this time, I don't know why I was so nervous. He is tall, dark and handsome, and above all, he is the star of our school basketball team. All the girls in school are mad for him. I thought he would never like a girl like me! Oh, I think I must be in love!",
+      "topic": "feelings",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedTopic": "feelings",
       "acceptedSuggestions": [
         "topic"
       ]

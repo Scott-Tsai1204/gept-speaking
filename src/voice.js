@@ -15,7 +15,7 @@ const CONTR = {"i'm":"i am","here's":"here is","we're":"we are","you're":"you ar
   "haven't":"have not","hasn't":"has not","hadn't":"had not",
   "should've":"should have","could've":"could have","would've":"would have","must've":"must have","might've":"might have",
   "you've":"you have","we've":"we have","they've":"they have",
-  "you'll":"you will","he'll":"he will","she'll":"she will","it'll":"it will","we'll":"we will","they'll":"they will","that'll":"that will","when'll":"when will",
+  "you'll":"you will","he'll":"he will","she'll":"she will","it'll":"it will","we'll":"we will","they'll":"they will","that'll":"that will","when'll":"when will","gonna":"going to","wanna":"want to","gotta":"got to",
   // 有歧義的縮寫展開成「可選字」（would|had）：對齊時跟其中任何一個相同就算對（見 tokEq）
   "i'd":"i would|had","you'd":"you would|had","he'd":"he would|had","she'd":"she would|had","it'd":"it would|had",
   "we'd":"we would|had","they'd":"they would|had",
