@@ -4340,6 +4340,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_medium_116",
+      "text": "People say Taipei is the biggest city in Taiwan.",
+      "difficulty": "medium",
+      "topic": "travel",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "travel",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_117",
+      "text": "I'd love to help you if you're in trouble.",
+      "difficulty": "medium",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_118",
+      "text": "Please don't bite your fingernails in front of the boss.",
+      "difficulty": "medium",
+      "topic": "school_work",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school_work",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_119",
+      "text": "Have you ever heard the phrase \"Haste makes waste\"?",
+      "difficulty": "medium",
+      "topic": "society",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "society",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_120",
+      "text": "Mark told me what date Sharon will visit us next month.",
+      "difficulty": "medium",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5082,6 +5157,18 @@
       "sourceBook": "Book7",
       "sourcePage": "Page 108",
       "suggestedTopic": "weekend",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_064",
+      "text": "A few months ago, Bob met a girl at a café. They didn't talk but looked at each other for a short while. Right then, he knew he had fallen in love with her at first sight. He constantly thought about her afterwards. Then he saw her again in a bookstore last Sunday and finally invited her out.",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedTopic": "social",
       "acceptedSuggestions": [
         "topic"
       ]
