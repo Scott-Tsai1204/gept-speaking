@@ -5136,6 +5136,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_medium_141",
+      "text": "You can't take a chance on that.",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_142",
+      "text": "I hate fish. I just can't stand the taste.",
+      "difficulty": "medium",
+      "topic": "food",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "food",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_143",
+      "text": "I have a headache, and it's killing me!",
+      "difficulty": "medium",
+      "topic": "health",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "health",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_144",
+      "text": "Studying hard is all I ask of you.",
+      "difficulty": "medium",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_145",
+      "text": "Sooner or later, you have to make up your mind.",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -6011,6 +6086,18 @@
       "sourceBook": "Book8",
       "sourcePage": "Page 17",
       "suggestedTopic": "self_introduction",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_075",
+      "text": "Angry Birds is a video game created by a computer game company in Finland in 2009. Since then, over 12 million copies of the game have been sold worldwide. Players all over the world are crazy about those flying birds and round green pigs, which are the main figures of the game. You may wonder why it has become so successful. It is because this game is so funny and enjoyable that you do not want to stop once you start playing it. Besides, you can easily download this game to your computers or smartphones at a very low price. Because of its popularity, this video game was already made into a 3-D movie in 2016.",
+      "topic": "entertainment",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 19",
+      "suggestedTopic": "entertainment",
       "acceptedSuggestions": [
         "topic"
       ]
