@@ -4415,6 +4415,66 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_hard_060",
+      "text": "Please give me coffee, a sandwich, a salad and a dessert.",
+      "difficulty": "hard",
+      "topic": "restaurant",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 124",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "restaurant",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_121",
+      "text": "Would you like something to drink before you order?",
+      "difficulty": "medium",
+      "topic": "restaurant",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 124",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "restaurant",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_122",
+      "text": "Could you show me the way to the train station?",
+      "difficulty": "medium",
+      "topic": "directions",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 124",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "directions",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_061",
+      "text": "Maria won't listen to you if you lie to her.",
+      "difficulty": "hard",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 124",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5169,6 +5229,18 @@
       "sourceBook": "Book7",
       "sourcePage": "Page 116",
       "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_065",
+      "text": "Johnson was a lazy worker. He hated to get up early for work every morning. He always had to be woken by his wife. Last Thursday, his wife went out in the early morning and didn't wake him up. So he was late for work again. This time his boss was so angry that he was fired. He lost his job once again.",
+      "topic": "school_work",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 124",
+      "suggestedTopic": "school_work",
       "acceptedSuggestions": [
         "topic"
       ]
