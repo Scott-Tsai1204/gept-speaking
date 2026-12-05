@@ -4776,6 +4776,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_medium_131",
+      "text": "Hurry up, or you'll miss the third train.",
+      "difficulty": "medium",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_168",
+      "text": "When is your flight to Hualien?",
+      "difficulty": "easy",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_132",
+      "text": "Mike usually leaves home for school at 6:45.",
+      "difficulty": "medium",
+      "topic": "daily_routine",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_routine",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_064",
+      "text": "She can't come because she's busy mopping the floors.",
+      "difficulty": "hard",
+      "topic": "home",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "home",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_169",
+      "text": "I wonder what's in the box.",
+      "difficulty": "easy",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5590,6 +5665,18 @@
       "sourceBook": "Book7",
       "sourcePage": "Page 148",
       "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_070",
+      "text": "Flora is a secretary at a shoe factory. She usually works eight hours a day, five days a week. Her boss likes her very much because she's a quick and thoughtful employee. Every time he asks her to do something, she always finishes it on time and does it perfectly. She's a really good worker.",
+      "topic": "school_work",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedTopic": "school_work",
       "acceptedSuggestions": [
         "topic"
       ]
