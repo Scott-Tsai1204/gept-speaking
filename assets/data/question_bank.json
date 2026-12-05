@@ -4265,6 +4265,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_medium_114",
+      "text": "Did she have a pen in her right hand?",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_156",
+      "text": "Please don't be late again.",
+      "difficulty": "easy",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_157",
+      "text": "Paul read the novel on Thursday evening.",
+      "difficulty": "easy",
+      "topic": "hobbies",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "hobbies",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_115",
+      "text": "I'm wondering how much this watch cost you.",
+      "difficulty": "medium",
+      "topic": "shopping",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "shopping",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_059",
+      "text": "If there's no rain tomorrow, we'll go hiking in the mountains.",
+      "difficulty": "hard",
+      "topic": "weather",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "weather",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -4995,6 +5070,18 @@
       "sourceBook": "Book7",
       "sourcePage": "Page 100",
       "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_063",
+      "text": "Spring is a warm season. People usually like to go outside for picnics. The Wu family have decided to go to Yangmingshan National Park this weekend. Mr. Wu's son is eight years old and his daughter is a fourteen-year-old student at a junior high near Taichung. They all can't wait for the weekend to come.",
+      "topic": "weekend",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedTopic": "weekend",
       "acceptedSuggestions": [
         "topic"
       ]
