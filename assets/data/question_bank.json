@@ -4190,6 +4190,727 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_easy_155",
+      "text": "Would you like to join us?",
+      "difficulty": "easy",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_110",
+      "text": "Peter is taller than everyone else in his class.",
+      "difficulty": "medium",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_111",
+      "text": "When'll they start to build the MRT system in Kaohsiung?",
+      "difficulty": "medium",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_112",
+      "text": "Please bring me a cup of coffee when you come.",
+      "difficulty": "medium",
+      "topic": "food",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "food",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_113",
+      "text": "The department store opens at 9:30 on Saturdays.",
+      "difficulty": "medium",
+      "topic": "shopping",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "shopping",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_114",
+      "text": "Did she have a pen in her right hand?",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_156",
+      "text": "Please don't be late again.",
+      "difficulty": "easy",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_157",
+      "text": "Paul read the novel on Thursday evening.",
+      "difficulty": "easy",
+      "topic": "hobbies",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "hobbies",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_115",
+      "text": "I'm wondering how much this watch cost you.",
+      "difficulty": "medium",
+      "topic": "shopping",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "shopping",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_059",
+      "text": "If there's no rain tomorrow, we'll go hiking in the mountains.",
+      "difficulty": "hard",
+      "topic": "weather",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "weather",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_116",
+      "text": "People say Taipei is the biggest city in Taiwan.",
+      "difficulty": "medium",
+      "topic": "travel",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "travel",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_117",
+      "text": "I'd love to help you if you're in trouble.",
+      "difficulty": "medium",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_118",
+      "text": "Please don't bite your fingernails in front of the boss.",
+      "difficulty": "medium",
+      "topic": "school_work",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school_work",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_119",
+      "text": "Have you ever heard the phrase \"Haste makes waste\"?",
+      "difficulty": "medium",
+      "topic": "society",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "society",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_120",
+      "text": "Mark told me what date Sharon will visit us next month.",
+      "difficulty": "medium",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_060",
+      "text": "Please give me coffee, a sandwich, a salad and a dessert.",
+      "difficulty": "hard",
+      "topic": "restaurant",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 124",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "restaurant",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_121",
+      "text": "Would you like something to drink before you order?",
+      "difficulty": "medium",
+      "topic": "restaurant",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 124",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "restaurant",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_122",
+      "text": "Could you show me the way to the train station?",
+      "difficulty": "medium",
+      "topic": "directions",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 124",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "directions",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_061",
+      "text": "Maria won't listen to you if you lie to her.",
+      "difficulty": "hard",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 124",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_123",
+      "text": "No matter what happens, I'll be with you.",
+      "difficulty": "medium",
+      "topic": "feelings",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "feelings",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_124",
+      "text": "We have less rain this year than before.",
+      "difficulty": "medium",
+      "topic": "weather",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "weather",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_158",
+      "text": "Please don't leave me alone.",
+      "difficulty": "easy",
+      "topic": "feelings",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "feelings",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_062",
+      "text": "I got a watch, a handbag, and a credit card for my birthday.",
+      "difficulty": "hard",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_125",
+      "text": "The bookstore doesn't open until 10:30 every Sunday.",
+      "difficulty": "medium",
+      "topic": "shopping",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "notes": "book reads \"10: 30\", space removed (user confirmed)",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "shopping",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_159",
+      "text": "What a beautiful day!",
+      "difficulty": "easy",
+      "topic": "weather",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "weather",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_063",
+      "text": "Kevin couldn't go hiking with us because he caught a cold.",
+      "difficulty": "hard",
+      "topic": "health",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "health",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_160",
+      "text": "Listen to what the teacher says.",
+      "difficulty": "easy",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_161",
+      "text": "Is Mrs. Smith in?",
+      "difficulty": "easy",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_162",
+      "text": "How much does this sofa cost?",
+      "difficulty": "easy",
+      "topic": "shopping",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "shopping",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_163",
+      "text": "Nice day, isn't it?",
+      "difficulty": "easy",
+      "topic": "weather",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "weather",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_164",
+      "text": "Are John and Kate good friends?",
+      "difficulty": "easy",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_165",
+      "text": "I can't hear you.",
+      "difficulty": "easy",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_126",
+      "text": "His cell phone number is 093-485-3776.",
+      "difficulty": "medium",
+      "topic": "personal_information",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "personal_information",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_127",
+      "text": "Which movie theater did you go to last Saturday?",
+      "difficulty": "medium",
+      "topic": "entertainment",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "entertainment",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_128",
+      "text": "Get up early, or you'll be late.",
+      "difficulty": "medium",
+      "topic": "daily_routine",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_routine",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_129",
+      "text": "I'm bringing apples and David's bringing potato chips.",
+      "difficulty": "medium",
+      "topic": "food",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "food",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_130",
+      "text": "She was given an opportunity to travel around America.",
+      "difficulty": "medium",
+      "topic": "travel",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "travel",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_166",
+      "text": "They won't play baseball this afternoon.",
+      "difficulty": "easy",
+      "topic": "sports",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "sports",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_167",
+      "text": "Flight M372 is leaving in fifteen minutes.",
+      "difficulty": "easy",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_131",
+      "text": "Hurry up, or you'll miss the third train.",
+      "difficulty": "medium",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_168",
+      "text": "When is your flight to Hualien?",
+      "difficulty": "easy",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_132",
+      "text": "Mike usually leaves home for school at 6:45.",
+      "difficulty": "medium",
+      "topic": "daily_routine",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_routine",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_064",
+      "text": "She can't come because she's busy mopping the floors.",
+      "difficulty": "hard",
+      "topic": "home",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "home",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_169",
+      "text": "I wonder what's in the box.",
+      "difficulty": "easy",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_170",
+      "text": "Let's go for a swim today.",
+      "difficulty": "easy",
+      "topic": "sports",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 162",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "sports",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_133",
+      "text": "He doesn't tell the truth, does he?",
+      "difficulty": "medium",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 162",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_171",
+      "text": "Can you tell me why she's crying?",
+      "difficulty": "easy",
+      "topic": "feelings",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 162",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "feelings",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_134",
+      "text": "Mr. Wu has one brother and 13 sisters.",
+      "difficulty": "medium",
+      "topic": "family",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 162",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "family",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -4908,6 +5629,127 @@
       "sourcePage": "Page 54",
       "notes": "CD 1-40",
       "suggestedTopic": "society",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_062",
+      "text": "When Kevin came home yesterday afternoon, he forgot to bring the key with him. Nobody was home, so he had to wait outside for his parents. They didn't come back until 7:00. He missed his favorite TV program, and he had lots of homework to do. What a bad day!",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_063",
+      "text": "Spring is a warm season. People usually like to go outside for picnics. The Wu family have decided to go to Yangmingshan National Park this weekend. Mr. Wu's son is eight years old and his daughter is a fourteen-year-old student at a junior high near Taichung. They all can't wait for the weekend to come.",
+      "topic": "weekend",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 108",
+      "suggestedTopic": "weekend",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_064",
+      "text": "A few months ago, Bob met a girl at a café. They didn't talk but looked at each other for a short while. Right then, he knew he had fallen in love with her at first sight. He constantly thought about her afterwards. Then he saw her again in a bookstore last Sunday and finally invited her out.",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 116",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_065",
+      "text": "Johnson was a lazy worker. He hated to get up early for work every morning. He always had to be woken by his wife. Last Thursday, his wife went out in the early morning and didn't wake him up. So he was late for work again. This time his boss was so angry that he was fired. He lost his job once again.",
+      "topic": "school_work",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 124",
+      "suggestedTopic": "school_work",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_066",
+      "text": "Mr. Chen used to walk along the street in the early morning. He would always carry some food with him. When he saw stray dogs, he would give it to them. He hoped there would be fewer strays in the streets because they were easily run over by cars or trucks. It was really terrible.",
+      "topic": "animals",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "suggestedTopic": "animals",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_067",
+      "text": "Have you ever read the novel \"Harry Potter\"? It's a story about a short, weak and poor boy with glasses. He was born a wizard and was raised by his mean aunt. One day, he was sent to a school that taught young witches or wizards how to use magic. He was a kind boy who liked to help people. Are you like him?",
+      "topic": "hobbies",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedTopic": "hobbies",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_068",
+      "text": "Last Sunday was Julia's birthday. Her mother bought her a cell phone. She was very excited to get this present because it was the most fashionable model. She used it to tell all her friends the news. She just couldn't wait to show it off.",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_069",
+      "text": "Laura will go on a picnic with some friends next Sunday. She's so happy because they were her classmates in her elementary school. She hasn't seen them since they graduated from school. There were good times and bad times at school. They are going to talk a lot.",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_070",
+      "text": "Flora is a secretary at a shoe factory. She usually works eight hours a day, five days a week. Her boss likes her very much because she's a quick and thoughtful employee. Every time he asks her to do something, she always finishes it on time and does it perfectly. She's a really good worker.",
+      "topic": "school_work",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 154",
+      "suggestedTopic": "school_work",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_071",
+      "text": "Frank isn't nice and kind to others. He likes to criticize people behind their backs. He never notices that people don't like him. He always thinks he knows everything and is better than everyone else. No one wants to make friends with him. Frank! He should learn some manners.",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 162",
+      "notes": "book reads \"better ethan everyone\", corrected to \"than\" (user confirmed)",
+      "suggestedTopic": "social",
       "acceptedSuggestions": [
         "topic"
       ]

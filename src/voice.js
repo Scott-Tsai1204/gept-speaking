@@ -15,7 +15,7 @@ const CONTR = {"i'm":"i am","here's":"here is","we're":"we are","you're":"you ar
   "haven't":"have not","hasn't":"has not","hadn't":"had not",
   "should've":"should have","could've":"could have","would've":"would have","must've":"must have","might've":"might have",
   "you've":"you have","we've":"we have","they've":"they have",
-  "you'll":"you will","he'll":"he will","she'll":"she will","it'll":"it will","we'll":"we will","they'll":"they will","that'll":"that will",
+  "you'll":"you will","he'll":"he will","she'll":"she will","it'll":"it will","we'll":"we will","they'll":"they will","that'll":"that will","when'll":"when will",
   // 有歧義的縮寫展開成「可選字」（would|had）：對齊時跟其中任何一個相同就算對（見 tokEq）
   "i'd":"i would|had","you'd":"you would|had","he'd":"he would|had","she'd":"she would|had","it'd":"it would|had",
   "we'd":"we would|had","they'd":"they would|had",
@@ -151,6 +151,21 @@ function matchCompounds(ref, hyp){
   }
   return out;
 }
+// 標準答案的「名字's」（David's bringing）可能是 is／has 的縮寫，辨識結果寫成「david is」就合回「david's」。
+// 只看標準答案有的 X's，所以所有格（Wu's son）辨識成 wu's 照常比對；
+// 標準答案裡也有單獨的 X（Rosa's Café … Rosa is the name）就不合，免得把真的「X is」吃掉
+function matchPossessives(ref, hyp){
+  const refSet = new Set(ref.filter(t => t.endsWith("'s")));
+  if (!refSet.size) return hyp;
+  const plain = new Set(ref);
+  const out = [];
+  for (let j = 0; j < hyp.length; j++){
+    const b = hyp[j + 1];
+    if ((b === "is" || b === "has") && refSet.has(hyp[j] + "'s") && !plain.has(hyp[j])){ out.push(hyp[j] + "'s"); j++; continue; }
+    out.push(hyp[j]);
+  }
+  return out;
+}
 function normalizeYearTokens(tokens){
   const out = [];
   for (let k = 0; k < tokens.length; k++){
@@ -172,7 +187,7 @@ function normalizeYearTokens(tokens){
 
 // V6-D4.3 縮寫：語音辨識常把 DC 寫成 D.C. 或 D C（變成兩個單一字母），連續 2 個以上的單一字母合成一個字（D.C.／D C／DC → dc，
 // U.S.A. → usa）。a 和 I 本身是英文單字，不參與合併
-const isLetterToken = w => w.length === 1 && w >= "a" && w <= "z" && w !== "a" && w !== "i";
+const isLetterToken = w => w !== undefined && w.length === 1 && w >= "a" && w <= "z" && w !== "a" && w !== "i";
 function mergeLetterAbbreviations(tokens){
   const out = [];
   for (let k = 0; k < tokens.length; k++){
