@@ -4851,6 +4851,66 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_easy_170",
+      "text": "Let's go for a swim today.",
+      "difficulty": "easy",
+      "topic": "sports",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 162",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "sports",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_133",
+      "text": "He doesn't tell the truth, does he?",
+      "difficulty": "medium",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 162",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_171",
+      "text": "Can you tell me why she's crying?",
+      "difficulty": "easy",
+      "topic": "feelings",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 162",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "feelings",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_134",
+      "text": "Mr. Wu has one brother and 13 sisters.",
+      "difficulty": "medium",
+      "topic": "family",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 162",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "family",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5677,6 +5737,19 @@
       "sourceBook": "Book7",
       "sourcePage": "Page 154",
       "suggestedTopic": "school_work",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_071",
+      "text": "Frank isn't nice and kind to others. He likes to criticize people behind their backs. He never notices that people don't like him. He always thinks he knows everything and is better than everyone else. No one wants to make friends with him. Frank! He should learn some manners.",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 162",
+      "notes": "book reads \"better ethan everyone\", corrected to \"than\" (user confirmed)",
+      "suggestedTopic": "social",
       "acceptedSuggestions": [
         "topic"
       ]
