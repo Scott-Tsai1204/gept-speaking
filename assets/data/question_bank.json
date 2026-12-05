@@ -4475,6 +4475,82 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_medium_123",
+      "text": "No matter what happens, I'll be with you.",
+      "difficulty": "medium",
+      "topic": "feelings",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "feelings",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_124",
+      "text": "We have less rain this year than before.",
+      "difficulty": "medium",
+      "topic": "weather",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "weather",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_158",
+      "text": "Please don't leave me alone.",
+      "difficulty": "easy",
+      "topic": "feelings",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "feelings",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_062",
+      "text": "I got a watch, a handbag, and a credit card for my birthday.",
+      "difficulty": "hard",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_125",
+      "text": "The bookstore doesn't open until 10:30 every Sunday.",
+      "difficulty": "medium",
+      "topic": "shopping",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "notes": "book reads \"10: 30\", space removed (user confirmed)",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "shopping",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5241,6 +5317,18 @@
       "sourceBook": "Book7",
       "sourcePage": "Page 124",
       "suggestedTopic": "school_work",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_066",
+      "text": "Mr. Chen used to walk along the street in the early morning. He would always carry some food with him. When he saw stray dogs, he would give it to them. He hoped there would be fewer strays in the streets because they were easily run over by cars or trucks. It was really terrible.",
+      "topic": "animals",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 130",
+      "suggestedTopic": "animals",
       "acceptedSuggestions": [
         "topic"
       ]
