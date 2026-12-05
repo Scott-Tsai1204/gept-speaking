@@ -5061,6 +5061,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_easy_175",
+      "text": "Do you know what the sign says?",
+      "difficulty": "easy",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_069",
+      "text": "I'm not ready yet, so could you give me a few more minutes?",
+      "difficulty": "hard",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_138",
+      "text": "Hold on a second; I'll put you through.",
+      "difficulty": "medium",
+      "topic": "services",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "services",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_139",
+      "text": "Helen stopped talking after her teacher came in.",
+      "difficulty": "medium",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_140",
+      "text": "We have to check in two hours before the flight.",
+      "difficulty": "medium",
+      "topic": "travel",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "travel",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5924,6 +5999,18 @@
       "sourceBook": "Book8",
       "sourcePage": "Page 13",
       "suggestedTopic": "food",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_074",
+      "text": "My name is Alan, and I'm eighteen years old. I come from America. I just arrived in Taipei three weeks ago, and I plan to stay here for six months to learn some Chinese. So far, everything is great. I like this city and the school I go to very much. I have four classes every morning from Monday to Thursday, so I can travel a little bit around the city in the afternoon. On the weekend, my homestay parents, Mr. and Mrs. Lin, usually take me to lots of interesting places outside Taipei and show me so many great things about Taiwan. I'm so happy to be here that I don't want to go back to my own country!",
+      "topic": "self_introduction",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 17",
+      "suggestedTopic": "self_introduction",
       "acceptedSuggestions": [
         "topic"
       ]
