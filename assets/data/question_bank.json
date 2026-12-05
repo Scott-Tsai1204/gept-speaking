@@ -4986,6 +4986,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_hard_067",
+      "text": "How old are you, if you don't mind my asking?",
+      "difficulty": "hard",
+      "topic": "personal_information",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "personal_information",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_174",
+      "text": "Take the medicine on an empty stomach.",
+      "difficulty": "easy",
+      "topic": "health",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "health",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_136",
+      "text": "Oh, excuse me. I didn't know anyone was here.",
+      "difficulty": "medium",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_068",
+      "text": "You'd better hurry up, or you're gonna be late again.",
+      "difficulty": "hard",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_137",
+      "text": "Would you please stop using your mobile phone?",
+      "difficulty": "medium",
+      "topic": "technology",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "technology",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5837,6 +5912,18 @@
       "sourceBook": "Book8",
       "sourcePage": "Page 15",
       "suggestedTopic": "stories",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_073",
+      "text": "Jamie Oliver was born on May 27, 1975. He is a wonderful cook in the UK. He loves to share his secrets of cooking with people on his television shows. He believes that everyone can make simple but delicious food at home. But a lot of people in the UK have been so used to eating junk food. This is what Oliver wants to change. So he started by helping schools to serve fresh and healthy meats, vegetables, and fruits. He tried hard but failed, because feeding children healthily in Britain was still seen as a middle-class thing. It's really difficult to change people's eating habits!",
+      "topic": "food",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 13",
+      "suggestedTopic": "food",
       "acceptedSuggestions": [
         "topic"
       ]
