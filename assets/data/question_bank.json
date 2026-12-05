@@ -4190,6 +4190,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_easy_155",
+      "text": "Would you like to join us?",
+      "difficulty": "easy",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_110",
+      "text": "Peter is taller than everyone else in his class.",
+      "difficulty": "medium",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_111",
+      "text": "When'll they start to build the MRT system in Kaohsiung?",
+      "difficulty": "medium",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_112",
+      "text": "Please bring me a cup of coffee when you come.",
+      "difficulty": "medium",
+      "topic": "food",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "food",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_113",
+      "text": "The department store opens at 9:30 on Saturdays.",
+      "difficulty": "medium",
+      "topic": "shopping",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "shopping",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -4908,6 +4983,18 @@
       "sourcePage": "Page 54",
       "notes": "CD 1-40",
       "suggestedTopic": "society",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_062",
+      "text": "When Kevin came home yesterday afternoon, he forgot to bring the key with him. Nobody was home, so he had to wait outside for his parents. They didn't come back until 7:00. He missed his favorite TV program, and he had lots of homework to do. What a bad day!",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 100",
+      "suggestedTopic": "daily_life",
       "acceptedSuggestions": [
         "topic"
       ]
