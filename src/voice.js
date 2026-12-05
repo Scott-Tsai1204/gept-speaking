@@ -151,6 +151,21 @@ function matchCompounds(ref, hyp){
   }
   return out;
 }
+// 標準答案的「名字's」（David's bringing）可能是 is／has 的縮寫，辨識結果寫成「david is」就合回「david's」。
+// 只看標準答案有的 X's，所以所有格（Wu's son）辨識成 wu's 照常比對；
+// 標準答案裡也有單獨的 X（Rosa's Café … Rosa is the name）就不合，免得把真的「X is」吃掉
+function matchPossessives(ref, hyp){
+  const refSet = new Set(ref.filter(t => t.endsWith("'s")));
+  if (!refSet.size) return hyp;
+  const plain = new Set(ref);
+  const out = [];
+  for (let j = 0; j < hyp.length; j++){
+    const b = hyp[j + 1];
+    if ((b === "is" || b === "has") && refSet.has(hyp[j] + "'s") && !plain.has(hyp[j])){ out.push(hyp[j] + "'s"); j++; continue; }
+    out.push(hyp[j]);
+  }
+  return out;
+}
 function normalizeYearTokens(tokens){
   const out = [];
   for (let k = 0; k < tokens.length; k++){

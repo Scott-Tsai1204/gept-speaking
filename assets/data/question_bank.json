@@ -4701,6 +4701,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_medium_128",
+      "text": "Get up early, or you'll be late.",
+      "difficulty": "medium",
+      "topic": "daily_routine",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_routine",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_129",
+      "text": "I'm bringing apples and David's bringing potato chips.",
+      "difficulty": "medium",
+      "topic": "food",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "food",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_130",
+      "text": "She was given an opportunity to travel around America.",
+      "difficulty": "medium",
+      "topic": "travel",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "travel",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_166",
+      "text": "They won't play baseball this afternoon.",
+      "difficulty": "easy",
+      "topic": "sports",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "sports",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_167",
+      "text": "Flight M372 is leaving in fifteen minutes.",
+      "difficulty": "easy",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5502,6 +5577,18 @@
       "origin": "external",
       "sourceBook": "Book7",
       "sourcePage": "Page 142",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_069",
+      "text": "Laura will go on a picnic with some friends next Sunday. She's so happy because they were her classmates in her elementary school. She hasn't seen them since they graduated from school. There were good times and bad times at school. They are going to talk a lot.",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 148",
       "suggestedTopic": "social",
       "acceptedSuggestions": [
         "topic"

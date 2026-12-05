@@ -63,8 +63,9 @@ function scoreSpoken(q, text){
   // V6-D4.8 數字念法（a hundred → one hundred、one hundred and five 的 and）也一樣；拿掉的 and 不必念
   normalizeNumberWords(tokens.map(x => x.t)).forEach((t, k) => { tokens[k].t = t; });
   tokens = tokens.filter(x => x.t !== null);
-  const h = matchCompounds(tokens.map(x => x.t), tokenize(text || "")); // V6-D4.7 合成字拆開／合起來
-  const { ops, extra, dist } = align(tokens.map(x => x.t), h);
+  const ref = tokens.map(x => x.t);
+  const h = matchPossessives(ref, matchCompounds(ref, tokenize(text || ""))); // V6-D4.7 合成字拆開／合起來；名字's ↔ 名字 is/has
+  const { ops, extra, dist } = align(ref, h);
   const pct = text ? Math.round(Math.max(0, 1 - dist / tokens.length) * 100) : 0;
   const wordOk = tw.map(() => true);
   tokens.forEach((x, k) => { if (ops[k] !== "ok") wordOk[x.wi] = false; });
