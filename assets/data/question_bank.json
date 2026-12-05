@@ -4551,6 +4551,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_easy_159",
+      "text": "What a beautiful day!",
+      "difficulty": "easy",
+      "topic": "weather",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "weather",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_hard_063",
+      "text": "Kevin couldn't go hiking with us because he caught a cold.",
+      "difficulty": "hard",
+      "topic": "health",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedDifficulty": "hard",
+      "suggestedTopic": "health",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_160",
+      "text": "Listen to what the teacher says.",
+      "difficulty": "easy",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_161",
+      "text": "Is Mrs. Smith in?",
+      "difficulty": "easy",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_162",
+      "text": "How much does this sofa cost?",
+      "difficulty": "easy",
+      "topic": "shopping",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "shopping",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5329,6 +5404,18 @@
       "sourceBook": "Book7",
       "sourcePage": "Page 130",
       "suggestedTopic": "animals",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_067",
+      "text": "Have you ever read the novel \"Harry Potter\"? It's a story about a short, weak and poor boy with glasses. He was born a wizard and was raised by his mean aunt. One day, he was sent to a school that taught young witches or wizards how to use magic. He was a kind boy who liked to help people. Are you like him?",
+      "topic": "hobbies",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 136",
+      "suggestedTopic": "hobbies",
       "acceptedSuggestions": [
         "topic"
       ]
