@@ -20,13 +20,17 @@ const ANSWER_CATEGORY_DESC = {
   situational: "假設情境、詢問、請求或需要回應的問題"
 };
 const PRACTICE_LEVELS = [["all", "全部"], ["easy", "easy"], ["medium", "medium"], ["hard", "hard"]];
+// 複誦語速：滑桿 0.5～1.5（間隔 0.1），1＝原本的速度（speak 預設 rate 0.9），實際 rate＝0.9 × 倍數
+const REPEAT_BASE_RATE = 0.9;
+const REPEAT_SPEED_MIN = 0.5, REPEAT_SPEED_MAX = 1.5, REPEAT_SPEED_STEP = 0.1;
+const repeatRate = () => REPEAT_BASE_RATE * P.speed;
 // V6-D4：朗讀比照 GEPT 初級「朗讀句子與短文」：5 個句子＋1 篇短文一起，先準備 60 秒，再一次朗讀（最長 60 秒，見 voice.js 的 listenRead）
 // READ 題庫目前只有短文，句子從 REPEAT 題庫的 easy／medium 抽（同樣走 Shuffle Bag）
 const READ_PREP_SECONDS = 60;
 const READ_SENTENCES = 5;
 
 // 練習狀態只放在記憶體，離開就結束（不存檔）
-const P = { type: null, item: null, count: 0, sum: 0, scored: false, level: "all", showText: false, answerQueue: [] };
+const P = { type: null, item: null, count: 0, sum: 0, scored: false, level: "all", speed: 1, showText: false, answerQueue: [] };
 
 /* ---------- 題型選擇 ---------- */
 function renderPracticeHome(){
@@ -119,7 +123,8 @@ function renderPracticeItem(){
       <div class="practice-title">${PRACTICE_TYPES[type].title}練習</div>
       <div class="pts" id="pstats">${practiceStatsHtml()}</div>
     </header>
-    ${type === "repeat" ? `<div class="level-chips" role="group" aria-label="難度">${PRACTICE_LEVELS.map(([v, l]) => `<button data-level="${v}" class="${P.level === v ? "on" : ""}">${l}</button>`).join("")}</div>` : ""}
+    ${type === "repeat" ? `<div class="level-chips" role="group" aria-label="難度">${PRACTICE_LEVELS.map(([v, l]) => `<button data-level="${v}" class="${P.level === v ? "on" : ""}">${l}</button>`).join("")}</div>
+    <label class="speed-row">語速<input type="range" id="speed" min="${REPEAT_SPEED_MIN}" max="${REPEAT_SPEED_MAX}" step="${REPEAT_SPEED_STEP}" value="${P.speed}" aria-label="語速"><output id="speedVal">${P.speed.toFixed(1)}x</output></label>` : ""}
     <section class="stage practice-stage">
       <div class="practice-card">
         ${meta || toggle ? `<div class="practice-meta">${meta}${toggle}</div>` : ""}
@@ -136,6 +141,9 @@ function renderPracticeItem(){
   const tg = $("#toggleText");
   if (tg) tg.onclick = () => { P.showText = !P.showText; $("#ptext").classList.toggle("hidden", !P.showText); tg.textContent = P.showText ? "隱藏文字" : "顯示文字"; };
   app.querySelectorAll("[data-level]").forEach(b => { b.onclick = () => { if (P.level === b.dataset.level) return; P.level = b.dataset.level; nextPracticeItem(); }; });
+  // 調語速不重新出題，下一次播放（含「聽標準發音」）就用新速度
+  const sp = $("#speed");
+  if (sp) sp.oninput = () => { P.speed = Math.round(Number(sp.value) * 10) / 10; $("#speedVal").textContent = P.speed.toFixed(1) + "x"; };
   runPracticeItem();
 }
 
@@ -152,11 +160,12 @@ async function runPracticeItem(){
     const r = await listenRead(); if (tk !== S.token) return; // V6-D4：最長 60 秒，可按「我朗讀完了」
     return showSpokenResult(it.text, r);
   }
-  const text = P.type === "answer" ? it.q : it.text, rate = P.type === "answer" ? TEACHER_RATE : undefined;
+  const text = P.type === "answer" ? it.q : it.text;
   setState("hear", P.type === "answer" ? "請仔細聽題目" : "請仔細聽", "會播放兩次");
-  await speak(text, rate); if (tk !== S.token) return;
-  await sleep(1400);       if (tk !== S.token) return;
-  await speak(text, rate); if (tk !== S.token) return;
+  const rate = () => P.type === "answer" ? TEACHER_RATE : repeatRate(); // 每次播放前才讀，播放中途調滑桿第二次就生效
+  await speak(text, rate()); if (tk !== S.token) return;
+  await sleep(1400);         if (tk !== S.token) return;
+  await speak(text, rate()); if (tk !== S.token) return;
   await sleep(700);        if (tk !== S.token) return;
   setState("busy", P.type === "answer" ? "準備回答…" : "準備錄音…", "");
   if (P.type === "answer"){
@@ -237,7 +246,7 @@ function showSpokenResult(q, r){
       ${!hardFail && extra.length ? `<p class="heard">多說的字：<span class="en">${esc(extra.join(" "))}</span></p>` : ""}
       ${practiceActions("聽標準發音")}
     </div>`;
-  bindPracticeActions(() => speak(q));
+  bindPracticeActions(() => speak(q, P.type === "repeat" ? repeatRate() : undefined));
 }
 
 /* ---------- 問答的結果（AI 評分用 questions.js 的 requestAnswerScore） ---------- */
