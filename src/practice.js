@@ -124,7 +124,7 @@ function renderPracticeItem(){
       <div class="pts" id="pstats">${practiceStatsHtml()}</div>
     </header>
     ${type === "repeat" ? `<div class="level-chips" role="group" aria-label="難度">${PRACTICE_LEVELS.map(([v, l]) => `<button data-level="${v}" class="${P.level === v ? "on" : ""}">${l}</button>`).join("")}</div>
-    <label class="speed-row">語速<input type="range" id="speed" min="${REPEAT_SPEED_MIN}" max="${REPEAT_SPEED_MAX}" step="${REPEAT_SPEED_STEP}" value="${P.speed}" aria-label="語速"><output id="speedVal">${P.speed.toFixed(1)}x</output></label>` : ""}
+    <div class="speed-row"><span>語速</span><button type="button" class="speed-step" data-step="-1" aria-label="語速減慢 0.1">−</button><input type="range" id="speed" min="${REPEAT_SPEED_MIN}" max="${REPEAT_SPEED_MAX}" step="${REPEAT_SPEED_STEP}" value="${P.speed}" aria-label="語速"><button type="button" class="speed-step" data-step="1" aria-label="語速加快 0.1">+</button><output id="speedVal">${P.speed.toFixed(1)}x</output></div>` : ""}
     <section class="stage practice-stage">
       <div class="practice-card">
         ${meta || toggle ? `<div class="practice-meta">${meta}${toggle}</div>` : ""}
@@ -142,8 +142,19 @@ function renderPracticeItem(){
   if (tg) tg.onclick = () => { P.showText = !P.showText; $("#ptext").classList.toggle("hidden", !P.showText); tg.textContent = P.showText ? "隱藏文字" : "顯示文字"; };
   app.querySelectorAll("[data-level]").forEach(b => { b.onclick = () => { if (P.level === b.dataset.level) return; P.level = b.dataset.level; nextPracticeItem(); }; });
   // 調語速不重新出題，下一次播放（含「聽標準發音」）就用新速度
+  // 「−／+」一次微調 0.1（手指拖滑桿容易一次滑太多），到上下限就停用
   const sp = $("#speed");
-  if (sp) sp.oninput = () => { P.speed = Math.round(Number(sp.value) * 10) / 10; $("#speedVal").textContent = P.speed.toFixed(1) + "x"; };
+  if (sp){
+    const setSpeed = v => {
+      P.speed = Math.min(REPEAT_SPEED_MAX, Math.max(REPEAT_SPEED_MIN, Math.round(v * 10) / 10));
+      sp.value = P.speed;
+      $("#speedVal").textContent = P.speed.toFixed(1) + "x";
+      app.querySelectorAll(".speed-step").forEach(b => { b.disabled = b.dataset.step < 0 ? P.speed <= REPEAT_SPEED_MIN : P.speed >= REPEAT_SPEED_MAX; });
+    };
+    sp.oninput = () => setSpeed(Number(sp.value));
+    app.querySelectorAll(".speed-step").forEach(b => { b.onclick = () => setSpeed(P.speed + Number(b.dataset.step) * REPEAT_SPEED_STEP); });
+    setSpeed(P.speed);
+  }
   runPracticeItem();
 }
 
