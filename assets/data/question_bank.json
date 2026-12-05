@@ -5286,6 +5286,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_medium_150",
+      "text": "What sort of job are you looking for?",
+      "difficulty": "medium",
+      "topic": "school_work",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "school_work",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_177",
+      "text": "Aren't you taking your vacation next week?",
+      "difficulty": "easy",
+      "topic": "travel",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "travel",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_178",
+      "text": "Which college did Tom go to?",
+      "difficulty": "easy",
+      "topic": "school",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "school",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_151",
+      "text": "It must be great and worth giving it a go.",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_179",
+      "text": "Could you wait a second, please?",
+      "difficulty": "easy",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -6185,6 +6260,18 @@
       "sourceBook": "Book8",
       "sourcePage": "Page 21",
       "suggestedTopic": "health",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_077",
+      "text": "Dear Diary, I saw him walking toward me this morning. He looked into my eyes, and I didn't know what to do, so I just looked the other way. I used to smile at him or say \"Hello\" to him. But this time, I don't know why I was so nervous. He is tall, dark and handsome, and above all, he is the star of our school basketball team. All the girls in school are mad for him. I thought he would never like a girl like me! Oh, I think I must be in love!",
+      "topic": "feelings",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 23",
+      "suggestedTopic": "feelings",
       "acceptedSuggestions": [
         "topic"
       ]
