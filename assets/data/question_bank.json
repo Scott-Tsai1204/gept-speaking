@@ -5211,6 +5211,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_easy_176",
+      "text": "The clown made me laugh out loud.",
+      "difficulty": "easy",
+      "topic": "entertainment",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "entertainment",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_146",
+      "text": "The old man wanted more than he really needed.",
+      "difficulty": "medium",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_147",
+      "text": "He stopped his car first and then restarted the engine.",
+      "difficulty": "medium",
+      "topic": "transportation",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "transportation",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_148",
+      "text": "Is the customer asking for a cup of tea or coffee?",
+      "difficulty": "medium",
+      "topic": "restaurant",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "restaurant",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_149",
+      "text": "It is said that he is a handsome young man.",
+      "difficulty": "medium",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -6098,6 +6173,18 @@
       "sourceBook": "Book8",
       "sourcePage": "Page 19",
       "suggestedTopic": "entertainment",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_076",
+      "text": "There is an English saying that an apple a day keeps the doctor away. It means eating apples may help keep you healthy. However, this is not to say you don't need to see a doctor when you don't feel well. In fact, you need more than apples to enjoy good health, and there are several things you can do every day other than eating foods that are good for you. For instance, never forget to wash your hands after using the bathroom and before every meal. Taking regular baths or showers is necessary, too. Also, try to get regular exercise and have a good night's sleep. All of these are simple but important things to help you stay healthy and strong.",
+      "topic": "health",
+      "origin": "external",
+      "sourceBook": "Book8",
+      "sourcePage": "Page 21",
+      "suggestedTopic": "health",
       "acceptedSuggestions": [
         "topic"
       ]
