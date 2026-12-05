@@ -4626,6 +4626,81 @@
         "difficulty",
         "topic"
       ]
+    },
+    {
+      "id": "repeat_easy_163",
+      "text": "Nice day, isn't it?",
+      "difficulty": "easy",
+      "topic": "weather",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "weather",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_164",
+      "text": "Are John and Kate good friends?",
+      "difficulty": "easy",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "social",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_easy_165",
+      "text": "I can't hear you.",
+      "difficulty": "easy",
+      "topic": "daily_life",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedDifficulty": "easy",
+      "suggestedTopic": "daily_life",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_126",
+      "text": "His cell phone number is 093-485-3776.",
+      "difficulty": "medium",
+      "topic": "personal_information",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "personal_information",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
+    },
+    {
+      "id": "repeat_medium_127",
+      "text": "Which movie theater did you go to last Saturday?",
+      "difficulty": "medium",
+      "topic": "entertainment",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedDifficulty": "medium",
+      "suggestedTopic": "entertainment",
+      "acceptedSuggestions": [
+        "difficulty",
+        "topic"
+      ]
     }
   ],
   "read": [
@@ -5416,6 +5491,18 @@
       "sourceBook": "Book7",
       "sourcePage": "Page 136",
       "suggestedTopic": "hobbies",
+      "acceptedSuggestions": [
+        "topic"
+      ]
+    },
+    {
+      "id": "read_068",
+      "text": "Last Sunday was Julia's birthday. Her mother bought her a cell phone. She was very excited to get this present because it was the most fashionable model. She used it to tell all her friends the news. She just couldn't wait to show it off.",
+      "topic": "social",
+      "origin": "external",
+      "sourceBook": "Book7",
+      "sourcePage": "Page 142",
+      "suggestedTopic": "social",
       "acceptedSuggestions": [
         "topic"
       ]
